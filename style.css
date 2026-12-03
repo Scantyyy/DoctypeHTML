@@ -1,56 +1,55 @@
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            background-color: #E6E6FA;
-            color: #333;
-        }
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background-color: #E6E6FA;
+        color: #333;
+    }
 
-        header {
-            background-color: #D8BFD8;
-            color: black;
-            text-align: center;
-            padding: 30px;
-        }
+    header {
+        background-color: #D8BFD8;
+        color: black;
+        text-align: center;
+        padding: 30px;
+    }
 
-        nav {
-            background-color: #2C3E50;
-            padding: 15px;
-            text-align: center;
-        }
+    nav {
+        background-color: #2C3E50;
+        padding: 15px;
+        text-align: center;
+    }
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 15px;
-        }
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin: 15px;
+    }
 
-        nav a:hover {
-            text-decoration: underline;
-        }
+    nav a:hover {
+        text-decoration: underline;
+    }
 
-        main {
-            max-width: 850px;
-            margin: 25px auto;
-            padding: 20px;
-        }
+    main {
+        max-width: 850px;
+        margin: 25px auto;
+        padding: 20px;
+    }
 
-        section {
-            background-color: #EDEADE;
-            padding: 20px;
-            margin-bottom: 20px;
-            border-radius: 8px;
-        }
+    section {
+        background-color: white;
+        padding: 20px;
+        margin-bottom: 20px;
+        border-radius: 8px;
+    }
 
-        h2 {
-            color: #191970;
-        }
+    h2 {
+        color: #191970;
+    }
 
-        footer {
-            background-color: #2C3E50;
-            color: white;
-            text-align: center;
-            padding: 15px;
-        }
-    </style>
-
+    footer {
+        background-color: #2C3E50;
+        color: white;
+        text-align: center;
+        padding: 15px;
+    }
+</style>
