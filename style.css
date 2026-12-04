@@ -52,4 +52,153 @@
         text-align: center;
         padding: 15px;
     }
+
+.food-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.food-card {
+    background-color: #F8F7FC;
+    border: 1px solid #D8BFD8;
+    border-radius: 12px;
+    padding: 18px;
+    text-align: left;
+    transition: transform 0.2s ease;
+}
+
+.food-card:hover {
+    transform: translateY(-4px);
+}
+
+.food-card h3 {
+    color: #191970;
+    margin-bottom: 8px;
+}
+
+.food-card p {
+    color: #333;
+    margin: 6px 0;
+}
+
+.food-price {
+    font-size: 20px;
+    font-weight: bold;
+    color: #6B4C91;
+}
+
+.nutrition-button {
+    background-color: #2C3E50;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 14px;
+    margin-top: 12px;
+    cursor: pointer;
+}
+
+.nutrition-button:hover {
+    background-color: #6B4C91;
+}
+
+.nutrition-button:focus-visible,
+.close-button:focus-visible,
+.done-button:focus-visible {
+    outline: 3px solid #9877BD;
+    outline-offset: 3px;
+}
+
+.nutrition-dialog {
+    width: min(90%, 450px);
+    border: none;
+    border-radius: 15px;
+    padding: 25px;
+    background-color: #E6E6FA;
+    color: #333;
+}
+
+.nutrition-dialog::backdrop {
+    background-color: rgba(0, 0, 0, 0.55);
+}
+
+.dialog-content {
+    position: relative;
+}
+
+.dialog-content h3 {
+    color: #191970;
+    margin-bottom: 8px;
+}
+
+.dialog-content h4 {
+    margin-top: 22px;
+    color: #191970;
+}
+
+.close-button {
+    position: absolute;
+    top: -12px;
+    right: -8px;
+    border: none;
+    background: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: #2C3E50;
+}
+
+.nutrition-note {
+    font-size: 13px;
+    color: #666;
+}
+
+.nutrition-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.nutrition-item {
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.nutrition-item span {
+    font-size: 13px;
+    color: #666;
+}
+
+.nutrition-item strong {
+    font-size: 18px;
+    color: #6B4C91;
+}
+
+.done-button {
+    background-color: #2C3E50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+
+    .food-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .nutrition-dialog {
+        padding: 20px;
+    }
+
+}
+
 </style>
