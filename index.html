@@ -56,6 +56,75 @@
             </p>
 
         </section>
+	
+		<section id="foodfinder" class="portfolio-section">
+
+    		<h2>FoodFinder</h2>
+
+    		<p>
+        		Discover affordable meals from restaurants and cafes and explore their nutritional information.
+    		</p>
+
+    		<div id="foodGrid" class="food-grid">
+        		<!-- JavaScript will display the food cards here -->
+    		</div>
+
+    		<dialog id="nutritionDialog" class="nutrition-dialog">
+
+        		<div class="dialog-content">
+
+            		<button
+                		type="button"
+                		id="closeDialog"
+                		class="close-button"
+                		aria-label="Close nutritional information"
+            		>&times;</button>
+
+            		<h3 id="nutritionName">Food Name</h3>
+
+            		<p id="nutritionRestaurant"></p>
+
+            		<h4>Nutritional Information</h4>
+
+            		<p class="nutrition-note">
+                		Estimated values per serving.
+            		</p>
+
+            		<div class="nutrition-grid">
+
+                		<div class="nutrition-item">
+                    		<span>Energy</span>
+                    		<strong id="nutritionCalories"></strong>
+                		</div>
+
+                		<div class="nutrition-item">
+                    		<span>Protein</span>
+                    		<strong id="nutritionProtein"></strong>
+                		</div>
+
+                		<div class="nutrition-item">
+                    		<span>Carbohydrates</span>
+                    		<strong id="nutritionCarbs"></strong>
+                		</div>
+
+                		<div class="nutrition-item">
+                    		<span>Fat</span>
+                    		<strong id="nutritionFat"></strong>
+                		</div>
+
+            		</div>
+
+            		<button
+                		type="button"
+                		id="doneButton"
+                		class="done-button"
+            		>Close</button>
+
+        		</div>
+
+    		</dialog>
+
+		</section>
 
         <section id="description">
             <h2>Description</h2>
